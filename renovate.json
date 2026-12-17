@@ -5,7 +5,9 @@
   ],
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "docker-compose": {
     "managerFilePatterns": [
       "/(^|/)docker-compose[^/]*\\.ya?ml$/"
